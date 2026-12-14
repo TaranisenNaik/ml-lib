@@ -9,3 +9,14 @@ def calculate_mean(values: list[float]) -> float:
     for i in range(len(values)):
         s += values[i]
     return s/len(values)
+
+
+def calculate_variance(values, ddof=0):
+    """Return the arithmetic mean of a non-empty list of numbers."""
+    s = 0.0
+    if (len(values) == ddof):
+        raise ValueError
+    for i in range(len(values)):
+        s += (values[i]-calculate_mean(values))**2
+
+    return s/(len(values)-ddof)
