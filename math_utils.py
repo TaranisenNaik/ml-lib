@@ -11,6 +11,17 @@ def calculate_mean(values: list[float]) -> float:
     return s/len(values)
 
 
+def calculate_weighted_mean(val, wt):
+    s = 0
+    w = 0
+    for i in range(len(val)):
+        s = s+val[i]*wt[i]
+        w = w+wt[i]
+    if (w == 0):
+        raise ValueError
+    return s/w
+
+
 def calculate_variance(values, ddof=0):
     """Return the arithmetic mean of a non-empty list of numbers."""
     s = 0.0
