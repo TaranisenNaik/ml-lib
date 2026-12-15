@@ -23,8 +23,7 @@ def calculate_weighted_mean(val, wt):
 
 
 def calculate_variance(values, ddof=0):
-    """Return the arithmetic mean of a non-empty list of numbers."""
-    s = 0.0
+    s = 0
     if (len(values) == ddof):
         raise ValueError
     for i in range(len(values)):
