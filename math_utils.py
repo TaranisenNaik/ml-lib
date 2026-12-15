@@ -30,3 +30,7 @@ def calculate_variance(values, ddof=0):
         s += (values[i]-calculate_mean(values))**2
 
     return s/(len(values)-ddof)
+
+
+def calculate_std(values, ddof=0):
+    return mp.sqrt(calculate_variance(values, ddof))
