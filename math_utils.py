@@ -1,7 +1,7 @@
-import math as mp
+import math as mt
 
 
-def calculate_mean(values: list[float]) -> float:
+def calculate_mean(values) -> float:
     """Return the arithmetic mean of a non-empty list of numbers."""
     if not values:
         raise ValueError("values cannot be empty")
@@ -33,4 +33,4 @@ def calculate_variance(values, ddof=0):
 
 
 def calculate_std(values, ddof=0):
-    return mp.sqrt(calculate_variance(values, ddof))
+    return mt.sqrt(calculate_variance(values, ddof))
