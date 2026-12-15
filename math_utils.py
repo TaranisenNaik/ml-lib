@@ -11,7 +11,7 @@ def calculate_mean(values: list[float]) -> float:
     return s/len(values)
 
 
-def calculate_weighted_(val, wt):
+def calculate_weighted_mean(val, wt):
     s = 0
     w = 0
     for i in range(len(val)):
